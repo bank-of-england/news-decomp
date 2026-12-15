@@ -38,6 +38,7 @@ dev = [
     "pydoclint",
     "ruff",
     "pytest",
+    "pytest-cov>=6.3",
     "pyarrow",
     "syrupy",
     "pre-commit",
@@ -55,6 +56,9 @@ notebooks = [
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.pydoclint]
+exclude = '(^|[\\/])(\.git|\.tox|\.venv|venv|\.cache|build|dist|site|__pycache__)([\\/]|$)'
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
